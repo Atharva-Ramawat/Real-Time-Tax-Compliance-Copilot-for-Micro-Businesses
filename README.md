@@ -7,6 +7,8 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)
 ![Gemini AI](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=google)
 
+### 🔴 **Live Application:** [https://taxpilot.streamlit.app/](https://taxpilot.streamlit.app/)
+
 ---
 
 ## 📖 Overview
@@ -59,5 +61,5 @@ Follow these steps to run TaxPilot locally:
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/Atharva_Ramawat/TaxPilot.git](https://github.com/Atharva_Ramawat/TaxPilot.git)
+git clone https://github.com/Atharva_Ramawat/TaxPilot.git
 cd TaxPilot
